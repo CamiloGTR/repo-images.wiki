@@ -1,0 +1,18 @@
+## Enlaces Google Drive Aula Virtual
+Al compartir un enlace por Google Drive se genera una URL similar a esta:
+```
+https://drive.google.com/drive/folders/1rPc4tkKFjOJe1X8Of7boPOydkshQ7O7W?usp=sharing
+```
+De esta dirección debemos obtener el código ID a continuación en negrita. Ojo, el código está después del símbolo "/" y antes del "?"🤓
+```
+https://drive.google.com/drive/folders/1rPc4tkKFjOJe1X8Of7boPOydkshQ7O7W?usp=sharing
+```
+Luego tomamos ese código y lo pegamos en donde dice IDCARPETA❣
+```
+<iframe src="https://drive.google.com/embeddedfolderview?id=IDCARPETA#grid" width="100%" height="500" frameborder="0"></iframe>
+```
+El  código se debería ver más o menos así:🦄
+```
+<iframe src="https://drive.google.com/embeddedfolderview?id=1rPc4tkKFjOJe1X8Of7boPOydkshQ7O7W#grid" width="100%" height="500" frameborder="0"></iframe>
+```
+![Código Embed Google Drive Video en Moodle](https://raw.githubusercontent.com/CamiloGTR/repo-images/main/images/zoom-id-carpeta-google.png)
