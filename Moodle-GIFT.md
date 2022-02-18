@@ -12,7 +12,7 @@ Ejemplo
 <li> Enunciado 3
 ```
 
-# Salto de párrafo (Enter)
+## Salto de párrafo (Enter)
 Si deseamos hacer que un párrafo quede en una línea inferior (presionar enter). Debemos usar:
 ```
 <br>
