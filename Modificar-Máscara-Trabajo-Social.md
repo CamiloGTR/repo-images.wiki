@@ -1,5 +1,6 @@
 # Descripción
 Colección de distintos cambios que fueron necesarias realizar en la máscara de trabajo social usando para ello herramientas que permitieran llevar a cabo la tarrea de la mejor manera posible, sin eliminar partes del código que son fundamentales para el funcionamiento de la máscara.
+
 Abrimos Visual Studio Code y nos traemos el código de la máscara desde Moodle
 
 ![Código Moodle](https://raw.githubusercontent.com/CamiloGTR/repo-images/main/images/c%C3%B3digo-trabajo-social01.png)
