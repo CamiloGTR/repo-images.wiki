@@ -19,4 +19,4 @@ El  código se debería ver así:
 ```
 ![Código Embed Google Drive Video en Moodle](https://raw.githubusercontent.com/CamiloGTR/repo-images/main/images/zoom-id-carpeta-google.png)
 
-De esta manera, Moodle podrá leer y mostrar el contenido de la carpeta dentro de un aula virtual realizando cualquier tipo de cambio que el usuario realice (cambio de nombre, agregar o eliminar archivo, etc) de forma automática. 
+De esta manera, Moodle podrá leer y mostrar el contenido de la carpeta dentro de un aula virtual realizando cualquier tipo de cambio que el usuario lleve a cabo (cambio de nombre, agregar o eliminar archivo, etc) de forma automática. 
