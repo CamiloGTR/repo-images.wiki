@@ -3,7 +3,7 @@ Al compartir un enlace por Google Drive se genera una URL similar a esta:
 ```
 https://drive.google.com/drive/folders/1rPc4tkKFjOJe1X8Of7boPOydkshQ7O7W?usp=sharing
 ```
-De esta dirección debemos obtener el código ID a continuación en negrita. Ojo, el código está después del símbolo "/" y antes del "?"🤓
+De esta dirección debemos obtener el código ID, el cual está después del símbolo "/" y antes del "?". Para nuestro ejemplo corresponde a: "1rPc4tkKFjOJe1X8Of7boPOydkshQ7O7W"
 ```
 https://drive.google.com/drive/folders/1rPc4tkKFjOJe1X8Of7boPOydkshQ7O7W?usp=sharing
 ```
