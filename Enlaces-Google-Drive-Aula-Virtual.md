@@ -1,6 +1,4 @@
-## Enlaces Google Drive Aula Virtual
-
-### Descripción
+## Descripción
 
 - Establecer una carpeta embedada en Moodle, la cual contiene videos desde Google Drive correspondientes a las clases por realizadas por los docentes. De esta manera se evita subir los videos a Youtube y basta con el docente o Jefe de Carrera suba sus videos a las carpetas indicadas, para que luego Moodle sea capaz de embedar la información.
 
