@@ -1,5 +1,5 @@
 # Descripción
-Establecer **una carpeta embedada en Moodle**, la cual contiene videos que son obtenidos desde Google Drive correspondientes a las clases realizadas por los docentes. De esta manera se evita subir los videos a Youtube y basta con el docente o Jefe de Carrera suba sus videos a las carpetas indicadas, para que luego Moodle sea capaz de embedar la información.
+Establecer **una carpeta embedada en Moodle**, la cual contiene videos que son obtenidos desde Google Drive correspondientes a las clases realizadas por los docentes. De esta manera se evita subir los videos a Youtube y basta con que el docente o Jefe de Carrera suba sus videos a las carpetas indicadas, para que luego Moodle sea capaz de embedar la información.
 
 Al compartir un enlace por Google Drive se genera una URL similar a esta:
 ```
