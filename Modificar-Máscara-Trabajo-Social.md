@@ -1,5 +1,5 @@
 # Descripción
-Colección de distintos cambios que fueron necesarias realizar en la máscara de trabajo social usando para ello herramientas que permitieran llevar a cabo la tarrea de la mejor manera posible, sin eliminar partes del código que son fundamentales para el funcionamiento de la máscara.
+Colección de distintos cambios que fueron necesarias realizar en la máscara de trabajo social usando para ello herramientas que permitieran llevar a cabo la tarea de la mejor manera posible, sin eliminar partes del código que son fundamentales para el funcionamiento de la máscara.
 
 Abrimos Visual Studio Code y nos traemos el código de la máscara desde Moodle
 
@@ -8,7 +8,7 @@ Abrimos Visual Studio Code y nos traemos el código de la máscara desde Moodle
 Pegamos el código en Visual Studio Code y presionamos en la parte inferior "Plain Text". Eso abrirá una barra de búsqueda, en donde escribimos HTML. Eso nos permitirá tener el código con colores para una lectura más fácil:
 
 ![HTML Visual Studio Code](https://raw.githubusercontent.com/CamiloGTR/repo-images/main/images/c%C3%B3digo-trabajo-social02.png)
-(Este paso sólo se realiza una vez)
+(Este paso solo se realiza una vez)
 
 Una vez que tenemos los colores, sugiero usar la opción de "Word Wrap" para una mejor lectura del código. Lo que hace es encapsular el código en la ventana de trabajo para navegar de manera vertical. En Windows🤖 se hace con ALT+Z y en MAC🍎 con CMD+Z (creo).
 
@@ -57,7 +57,7 @@ Al mirar el código completo veremos:
       </ul>
 </div>
 ```
-Por lo tanto para cambiar el texto tendremos que hacer los cambios respetivos según corresponda:
+Por lo tanto, para cambiar el texto tendremos que hacer los cambios respetivos según corresponda:
 ```
 <div class="botoneraB paddingResp">
      <ul>
